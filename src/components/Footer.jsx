@@ -19,7 +19,7 @@ const Footer = () => {
   const socialLinks = [
     { icon: Facebook, href: "https://www.facebook.com/AnfaPharmaceuticals/", color: "hover:bg-blue-600" },
     { icon: Send, href: "https://t.me/anfauz", color: "hover:bg-blue-400" },
-    { icon: Instagram, href: "https://www.instagram.com/anfa_clinic/", color: "hover:bg-pink-500" },
+    { icon: Instagram, href: "https://www.instagram.com/anfagroup_uz/", color: "hover:bg-pink-500" },
   ];
 
   return (
