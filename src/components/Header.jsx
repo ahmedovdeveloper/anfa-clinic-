@@ -122,7 +122,7 @@ export default function Header() {
           <div className="flex items-center gap-6">
             <div className="flex items-center gap-2">
               <Phone size={12} />
-              <span className="font-medium">+998 (95) 144 24 20</span>
+              <span className="font-medium">+998 55 055 67 67</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin size={12} />

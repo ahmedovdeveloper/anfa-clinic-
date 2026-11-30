@@ -106,7 +106,7 @@ ${formData.message || "—"}
     {
       country: 'Uzbekistan',
       company: 'ООО «TOP PHARM SERVICE»',
-      phone: "+998 (95) 144 24 20",
+      phone: "+998 55 055 67 67",
       email: "info@anfa.uz",
       address: t("contact.addressTashkent"),
       color: "from-blue-500 to-cyan-500"

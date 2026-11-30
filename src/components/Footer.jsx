@@ -130,7 +130,7 @@ const Footer = () => {
 
                 <div className="flex gap-3">
                   <Phone size={18} className="text-orange-300" />
-                  <a href="tel:+998951442420">+998 (95) 144 24 20</a>
+                  <a href="tel:+998951442420">+998 55 055 67 67</a>
                 </div>
 
                 <div className="flex gap-3">
