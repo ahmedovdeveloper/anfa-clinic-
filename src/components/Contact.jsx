@@ -104,7 +104,7 @@ ${formData.message || "—"}
 
   const locations = [
     {
-      country: t("contact.countryUzbekistan"),
+      country: 'Uzbekistan',
       company: 'ООО «TOP PHARM SERVICE»',
       phone: "+998 (95) 144 24 20",
       email: "info@anfa.uz",
@@ -352,7 +352,8 @@ ${formData.message || "—"}
                         <Phone size={20} className="text-white" />
                       </div>
                       <div>
-                        <p className="text-sm font-medium text-slate-500 mb-1">{t("contact.phone")}:</p>
+                        <p className="text-sm font-medium text-slate-500 mb-1">Phone:</p>
+
                         <a 
                           href={`tel:${location.phone.replace(/\s/g, '')}`}
                           className="text-lg font-semibold text-slate-900 hover:text-blue-600 transition-colors"
@@ -376,20 +377,7 @@ ${formData.message || "—"}
                         </a>
                       </div>
                     </div>
-
-                    <div className="flex items-start gap-4">
-                      <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${location.color} flex items-center justify-center flex-shrink-0`}>
-                        <MapPin size={20} className="text-white" />
-                      </div>
-                      <div>
-                        <p className="text-sm font-medium text-slate-500 mb-1">{t("contact.address")}:</p>
-                        <p className="text-slate-700 leading-relaxed">
-                          {location.address}
-                        </p>
-                      </div>
-                    </div>
                   </div>
-
                   <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${location.color} opacity-5 rounded-bl-full group-hover:opacity-10 transition-opacity duration-500`}></div>
                 </div>
               ))}
